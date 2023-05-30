@@ -35,6 +35,15 @@ After configuring the profile RuneLite will automatically save it, and ORB will 
 
 `--script:name`
 
+### One-Click
+
+Easily run multiple accounts with a batch script!
+
+Provided is an example script that will launch multiple instance of ORB using quick-start args, with a 15s delay between each client!
+
+**[one-click.bat](https://pastebin.com/gEvWqPSG)**
+
+
 # Multibox & Farming
 
 ## Operation Security
