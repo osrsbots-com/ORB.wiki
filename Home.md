@@ -8,9 +8,14 @@
 
 <br/>
 
+## [FAQ](https://github.com/osrsbots-com/ORB/wiki/FAQ)
+Frequently asked questions
+
 ## [Getting Started](https://github.com/osrsbots-com/ORB/wiki/Getting-Started)
 What and how to do when first using the ORB client
 
+## [Common User Errors](https://github.com/osrsbots-com/ORB/wiki/Common-User-Errors)
+Details how to properly configure Java and your environment
 
 ## [Start Arguments](https://github.com/osrsbots-com/ORB/wiki/Start-Arguments)
 Quick-start and CLI documentation
