@@ -3,4 +3,4 @@
 
 ### Error - Firewall
 `My Launcher hangs/freezes on downloading a new update!`
-If there are no errors in console/log, and the resources were able to download but not the update - it is likely there is an internet configuration issue, likely a firewall. Ensure you are able to download the ORB_Launcher.jar from the dashboard on the same network. If the launcher download fails this will confirm the firewall issue, otherwise another issue may exist - in this scenario please [Report an Issue](https://github.com/osrsbots-com/ORB/issues)
+If there are no errors in console or log, **and the resources were able to download but not update** - it is likely there is an internet configuration issue. Please check your firewall and consider retrying with it disabled, if you are unable to proceed please [Report an Issue](https://github.com/osrsbots-com/ORB/issues)
