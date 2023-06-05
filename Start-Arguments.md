@@ -22,3 +22,13 @@ Multiple script arguments should be ; EX: `--script-args:one;two;three`
 ## Example
 
 `java -jar ORB_Launcher.jar --proxy:1 --world:301 --account:1 --script:echo --script-args:leader`
+
+
+
+## One-Click
+
+Easily run multiple accounts with a batch script!
+
+Provided is an example script that will launch multiple instance of ORB using quick-start args, with a 15s delay between each client!
+
+**[one-click.bat](https://pastebin.com/gEvWqPSG)**
