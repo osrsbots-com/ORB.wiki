@@ -1,5 +1,3 @@
-## FAQ
-
 **Q:** *What does Orb do?*
 
 * **A:** Simply put, Orb acts as a botting client built inside RuneLite.
