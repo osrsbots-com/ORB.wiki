@@ -46,7 +46,7 @@ Right click on the created package and reference the steps above `File > New > J
 
 Nice! Your project file structure is ready to use, almost ready to start scripting - but first we need to add the ORB and RuneLite API jars into our project, this will allow us to use all that they offer and create the scripts themselves.
 
-To do this we need to open the **Project Structure** by selecting `File > New > Package`
+To do this we need to open the project settings by selecting `File > Project Structure`
 Once the project settings are open select the **Libraries** tab.
 
 ![Project Structure](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/5.png?raw=true)
