@@ -1,5 +1,3 @@
-# Script API & Development
-
 Ask questions in `#development` on our Discord server: [here](https://discord.com/invite/ju4mbrv3Qs)
 
 JavaDocs: [here](https://osrsbots-com.github.io/ORB/)
@@ -45,5 +43,12 @@ Once the package is created you will need to create a main class, this is the st
 Right click on the created package and reference the steps above `File > New > Java Class`
 
 ![File Structure](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/4.png?raw=true)
+
+Nice! Your project file structure is ready to use, almost ready to start scripting - but first we need to add the ORB and RuneLite API jars into our project, this will allow us to use all that they offer and create the scripts themselves.
+
+To do this we need to open the **Project Structure** by selecting `File > New > Package`
+Once the project settings are open select the **Libraries** tab.
+
+![Project Structure](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/5.png?raw=true)
 
 ## Using the ORB API
