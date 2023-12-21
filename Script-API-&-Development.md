@@ -65,7 +65,8 @@ Click the `+` button to add a new Java library, there are three jars we need to 
 * client-X.X.X.jar
 * runelite-api-X.X.X.jar
 
-Combined, these provide access to the ORB and RuneLite API. They all work together and use references from each other - documentation for both can be found below.
+The library jars are downloaded automatically after opening ORB_Launcher.jar which can be downloaded from https://osrsbots.com/dashboard?module=download
+The jars are placed in `%LocalAppData/ORB/libs` on Windows and `` on MacOS/Linux. Combined, these provide access to the ORB and RuneLite API. They all work together and use references from each other - documentation for both can be found below.
 
 [ORB JavaDocs](https://osrsbots-com.github.io/ORB/) | [RuneLite JavaDocs](https://static.runelite.net/api/runelite-api/net/runelite/api/package-summary.html)
 
