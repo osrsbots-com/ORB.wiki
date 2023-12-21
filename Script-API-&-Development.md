@@ -1,22 +1,30 @@
-Ask questions in `#development` on our Discord server: [here](https://discord.com/invite/ju4mbrv3Qs)
+### JavaDocs
+https://osrsbots-com.github.io/ORB/
 
-JavaDocs: [here](https://osrsbots-com.github.io/ORB/)
+#### Ask questions in `#development` on our Discord server!
+https://osrsbots.com/discord
+
 
 ## Prerequisites and Dependencies
-* **Java Development Kit 11**
+### Java Development Kit 11
 
-RuneLite and therefore the ORB client requires Java Development Kit (JDK) 11 - Find the version for your operating system [here](https://www.oracle.com/java/technologies/javase/jdk11-archive-downloads.html)
+RuneLite and therefore the ORB client requires Java Development Kit (JDK) 11
 
-You can identify what version of Java you currently have by following the steps [here](https://www.java.com/en/download/help/version_manual.html)
+You can identify what version of Java you currently have by following the steps below
 
-  <br/>
+https://www.java.com/en/download/help/version_manual.html
 
+Or download and install the version for your operating system from here
 
-* **Integrated Development Environment**
+https://www.oracle.com/java/technologies/javase/jdk11-archive-downloads.html
+
+### Integrated Development Environment
 
 With the appropriate JDK installed, you will also need an Integrated Development Environment (IDE), it is recommended to use IntelliJ.
 
-IntelliJ has free and paid version, download one [here](https://www.jetbrains.com/idea/download/?section=windows)
+IntelliJ has free and paid version, download and install one to continue.
+
+https://www.jetbrains.com/idea/download
 
 ## Configuring your project
 
@@ -50,5 +58,18 @@ To do this we need to open the project settings by selecting `File > Project Str
 Once the project settings are open select the **Libraries** tab.
 
 ![Project Structure](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/5.png?raw=true)
+
+Click the `+` button to add a new Java library, there are three jars we need to add to the project.
+
+* orb-api.jar
+* client-X.X.X.jar
+* runelite-api-X.X.X.jar
+
+Combined, these provide access to the ORB and RuneLite API. They all work together and use references from each other - documentation for both can be found below.
+
+[ORB JavaDocs](https://osrsbots-com.github.io/ORB/) | [RuneLite JavaDocs](https://static.runelite.net/api/runelite-api/net/runelite/api/package-summary.html)
+
+![Library Jars](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/7.png?raw=true)
+
 
 ## Using the ORB API
