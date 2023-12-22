@@ -115,7 +115,7 @@ The first step is writing a Script is to implement the Script interface provided
 
 ![Script Interface](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/14.png?raw=true)
 
-The Script interface contains several methods to assist in script development, however, only one method `onLoop()` is **required**.
+The Script interface contains several methods to assist in script development, however, only one method `loop()` is **required**.
 
 ![Script Interface](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/15.png?raw=true)
 
