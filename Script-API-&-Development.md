@@ -111,6 +111,9 @@ Now that the project is completely configured, we have setup;
 * Artifact is configured to compile script to jar for production
 * Run/Debug configuration setup to run, test, and reload script code
 
+
+## Using the ORB API
+
 The first step is writing a Script is to implement the Script interface provided by `com.osrsbots.orb.scripts.Script`
 
 ![Script Interface](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/14.png?raw=true)
@@ -118,6 +121,3 @@ The first step is writing a Script is to implement the Script interface provided
 The Script interface contains several methods to assist in script development, however, only one method `loop()` is **required**.
 
 ![Script Interface](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/15.png?raw=true)
-
-
-## Using the ORB API
