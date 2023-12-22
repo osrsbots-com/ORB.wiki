@@ -127,9 +127,23 @@ The first step is writing a Script is to implement the Script interface provided
 
 ![Script Interface](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/14.png?raw=true)
 
-The [Script](https://osrsbots-com.github.io/ORB/com/osrsbots/orb/scripts/Script.html) interface contains several methods to assist in script development, however, only one method `loop()` is **required**, you can access the [ScriptUtil](https://osrsbots-com.github.io/ORB/com/osrsbots/orb/api/util/ScriptUtil.html) class to adjust execution delay of **loop()**, with `setLoopDelay()`, and more!
+The [Script](https://osrsbots-com.github.io/ORB/com/osrsbots/orb/scripts/Script.html) interface contains several methods to assist in script development, however, only one method `loop()` is **required**, you can access the [ScriptUtil](https://osrsbots-com.github.io/ORB/com/osrsbots/orb/api/util/ScriptUtil.html) class to adjust execution delay of **loop()**, with `setLoopDelay()`, and more! It is important that the main class is also annotated with the [ScriptMeta](https://osrsbots-com.github.io/ORB/com/osrsbots/orb/scripts/ScriptMeta.html) annotation, which provides ORB with information about your script - such as; author, name, and version.
 
 ![Script Interface](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/15.png?raw=true)
 
+### Development, Run, and Reload Code
+
+When you are ready to run your code, press the green play button to initialize the Run/Debug Configuration we created previously. This will execute the ORB Launcher into development mode and load script to test.
+
+![Run Dev Mode](https://raw.githubusercontent.com/osrsbots-com/ORB/javadocs/imgs/16.png)
+![Dev Mode](https://raw.githubusercontent.com/osrsbots-com/ORB/javadocs/imgs/17.png)
+
+With the ORB Launcher open, and in `DEV MODE`, code in your script can be updated live without restarting the application by following two steps.
+
+* Stop any running script
+* (Re)Build the project
+* Reload scripts
+
+![Reload Script](https://raw.githubusercontent.com/osrsbots-com/ORB/javadocs/imgs/19.png)
 
 ###
