@@ -69,7 +69,7 @@ Click the `+` button to add a new Java library, there are three jars we need to 
 * runelite-api-X.X.X.jar
 
 The library jars are downloaded automatically after opening ORB_Launcher.jar which can be downloaded from https://osrsbots.com/dashboard?module=download
-The jars are placed in `%LocalAppData\ORB\libs` on Windows, `/home/Username/ORB/libs` on Linux and in `/Users/Username/ORB/libs` on MacOS.
+The jars are placed in `%LocalAppData/ORB/libs` on Windows, `/home/Username/ORB/libs` on Linux and in `/Users/Username/ORB/libs` on MacOS.
 
 Combined, these provide access to the ORB and RuneLite API. They all work together and use references from each other - documentation for both can be found below.
 
@@ -146,4 +146,11 @@ With the ORB Launcher open, and in `DEV MODE`, code in your script can be update
 
 ![Reload Script](https://raw.githubusercontent.com/osrsbots-com/ORB/javadocs/imgs/19.png)
 
-###
+### Compiling for Production
+
+When you are ready to distribute your script you can compile the source into a .jar file by selecting `Build > Build Artifacts...`
+and within the follow up prompt, select, `Artifact Name > Build`
+
+![Build Artifact](https://raw.githubusercontent.com/osrsbots-com/ORB/javadocs/imgs/20.png)
+
+This will produce your compiled source code into a jar file, to load the script outside of development place the compiled jar into the `scripts` folder located at `%UserProfile%/ORB/scripts` on Windows, `/home/user/ORB/scripts` on Linux, and `/Users/Username/ORB/scripts` on MacOS.
