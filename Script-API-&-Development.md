@@ -28,6 +28,7 @@ https://www.jetbrains.com/idea/download
 
 ## Configuring your project
 
+### File Structure
 Begin configuring your project by opening IntelliJ and selecting `File > New > Project`
 
 ![New Project](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/1.png?raw=true)
@@ -52,6 +53,8 @@ Right click on the created package and reference the steps above `File > New > J
 
 ![File Structure](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/4.png?raw=true)
 
+### Import Library Jars
+
 Nice! Your project file structure is ready to use, almost ready to start scripting - but first we need to add the ORB and RuneLite API jars into our project, this will allow us to use all that they offer and create the scripts themselves.
 
 To do this we need to open the project settings by selecting `File > Project Structure`
@@ -74,6 +77,8 @@ Combined, these provide access to the ORB and RuneLite API. They all work togeth
 
 ![Library Jars](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/7.png?raw=true)
 
+### Configure Artifact
+
 Once the library jars are imported we need to setup the **Artifact**. This is the compiled Jar which is used to distribute your script for production!
 
 On the `Artifacts` tab click the `+` button and select `JAR > From modules with dependencies...`
@@ -92,6 +97,8 @@ Doing this ensures the library jars are not copied to the script's .jar file - w
 
 Press `OK` within the `Project Structure` to continue. The final step before writing code is to configure the `Rub/Debug Configurations`
 
+### Setup Run Configuration
+
 Near the top right, select `Current File > Edit Configurations...` 
 
 ![Run Configurations](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/11.png?raw=true)
@@ -107,7 +114,8 @@ The main class should be `com.osrsbots.orb.exec.Develop` this is how we will run
 
 Now that the project is completely configured, we have setup;
 
-* Library jars are imported
+* File structure has been created
+* Library jars are imported to the project
 * Artifact is configured to compile script to jar for production
 * Run/Debug configuration setup to run, test, and reload script code
 
