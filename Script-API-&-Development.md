@@ -66,11 +66,28 @@ Click the `+` button to add a new Java library, there are three jars we need to 
 * runelite-api-X.X.X.jar
 
 The library jars are downloaded automatically after opening ORB_Launcher.jar which can be downloaded from https://osrsbots.com/dashboard?module=download
-The jars are placed in `%LocalAppData/ORB/libs` on Windows and `` on MacOS/Linux. Combined, these provide access to the ORB and RuneLite API. They all work together and use references from each other - documentation for both can be found below.
+The jars are placed in `%LocalAppData\ORB\libs` on Windows, `/home/Username/ORB/libs` on Linux and in `/Users/Username/ORB/libs` on MacOS.
+
+Combined, these provide access to the ORB and RuneLite API. They all work together and use references from each other - documentation for both can be found below.
 
 [ORB JavaDocs](https://osrsbots-com.github.io/ORB/) | [RuneLite JavaDocs](https://static.runelite.net/api/runelite-api/net/runelite/api/package-summary.html)
 
 ![Library Jars](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/7.png?raw=true)
 
+Once the library jars are imported we need to setup the **Artifact**. This is the compiled Jar which is used to distribute your script for production!
+
+On the `Artifacts` tab click the `+` button and select `JAR > From modules with dependencies...`
+
+![Artifacts](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/8.png?raw=true)
+
+In the next prompt leave the settings to the default, ensure they match the picture below, and press `OK`
+
+![New Artifact](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/9.png?raw=true)
+
+Once the artifact is created you must select the imported jars from the `Output Layout` and press `-` to **Remove** them.
+
+Doing this ensures the library jars are not copied to the script's .jar file - which reduces file size, prevents duplicate imports, and prevents possible conflicts.
+
+![Output Layout](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/10.png?raw=true)
 
 ## Using the ORB API
