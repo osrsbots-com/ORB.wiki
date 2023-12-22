@@ -90,4 +90,19 @@ Doing this ensures the library jars are not copied to the script's .jar file - w
 
 ![Output Layout](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/10.png?raw=true)
 
+Press `OK` within the `Project Structure` to continue. The final step before writing code is to configure the `Rub/Debug Configurations`
+
+Near the top right, select `Current File > Edit Configurations...` 
+
+![Run Configurations](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/11.png?raw=true)
+
+Press the `+` button and select `Add New Configuration`
+
+![New Run Config](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/12.png?raw=true)
+
+You may change the name to anything you'd like, here we use **Develop**.
+The main class should be `com.osrsbots.orb.exec.Develop` this is how we will run **development mode**, write scripts, and easily reload changes to test code. Once done press `OK` to add the run configuration - and it's time to start writing some code!
+
+
+
 ## Using the ORB API
