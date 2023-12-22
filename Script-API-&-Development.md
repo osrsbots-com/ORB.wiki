@@ -122,10 +122,14 @@ Now that the project is completely configured, we have setup;
 
 ## Using the ORB API
 
+### Script Interface
 The first step is writing a Script is to implement the Script interface provided by `com.osrsbots.orb.scripts.Script`
 
 ![Script Interface](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/14.png?raw=true)
 
-The Script interface contains several methods to assist in script development, however, only one method `loop()` is **required**.
+The [Script](https://osrsbots-com.github.io/ORB/com/osrsbots/orb/scripts/Script.html) interface contains several methods to assist in script development, however, only one method `loop()` is **required**, you can access the [ScriptUtil](https://osrsbots-com.github.io/ORB/com/osrsbots/orb/api/util/ScriptUtil.html) class to adjust execution delay of **loop()**, with `setLoopDelay()`, and more!
 
 ![Script Interface](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/15.png?raw=true)
+
+
+###
