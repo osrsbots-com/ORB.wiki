@@ -103,6 +103,21 @@ Press the `+` button and select `Add New Configuration`
 You may change the name to anything you'd like, here we use **Develop**.
 The main class should be `com.osrsbots.orb.exec.Develop` this is how we will run **development mode**, write scripts, and easily reload changes to test code. Once done press `OK` to add the run configuration - and it's time to start writing some code!
 
+![Create Run Configuration](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/13.png?raw=true)
+
+Now that the project is completely configured, we have setup;
+
+* Library jars are imported
+* Artifact is configured to compile script to jar for production
+* Run/Debug configuration setup to run, test, and reload script code
+
+The first step is writing a Script is to implement the Script interface provided by `com.osrsbots.orb.scripts.Script`
+
+![Script Interface](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/14.png?raw=true)
+
+The Script interface contains several methods to assist in script development, however, only one method `onLoop()` is **required**.
+
+![Script Interface](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/15.png?raw=true)
 
 
 ## Using the ORB API
