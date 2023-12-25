@@ -202,5 +202,16 @@ public void onAnimationChanged(AnimationChanged e) {
 }
 ```
 
+#### Interactions
+
+##### Actors
+
+##### Objects
+
+##### Loot
+
+##### Items
+
+
 
 
