@@ -1,4 +1,4 @@
-## ORB stores data is the following path(s)
+## ORB stores data in the following path(s)
 
 ### Windows
 
