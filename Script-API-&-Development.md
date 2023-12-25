@@ -154,3 +154,53 @@ and within the follow up prompt, select, `Artifact Name > Build`
 ![Build Artifact](https://raw.githubusercontent.com/osrsbots-com/ORB/javadocs/imgs/20.png)
 
 This will produce your compiled source code into a jar file, to load the script outside of development place the compiled jar into the `scripts` folder located at `%UserProfile%/ORB/scripts` on Windows, `/home/user/ORB/scripts` on Linux, and `/Users/Username/ORB/scripts` on MacOS.
+
+### Snippets and Example Code
+
+Examples Scripts:
+https://github.com/osrsbots-com/ORB
+
+#### Events
+
+Using the provided methods from [com.osrsbots.orb.scripts.Script](https://osrsbots-com.github.io/ORB/com/osrsbots/orb/scripts/Script.html) - `onPlayerLogin(RSPlayer)` and `onPlayerLogout()` you can easily monitor and track the local player's login state.
+
+```
+final AtomicBoolean shouldLoop = new AtomicBoolean(false);
+    
+@Override
+public void onPlayerLogin(RSPlayer player) {
+    shouldLoop.set(true);
+}
+    
+@Override
+public void onPlayerLogout() {
+    shouldLoop.set(false);
+}
+```
+
+Aside from login state, you also have full access to [net.runelite.api.events](https://static.runelite.net/api/runelite-api/net/runelite/api/events/package-summary.html) - such as GameTick, NpcSpawned, AnimationChanged, and much more!
+
+To listen to RuneLite events use ORB.getInstance() to add/remove the specified class as an event listener. Once this is complete
+the registered class may use the `@Subscribe` annotation for any valid events - the subscribing method must be named appropriately relative to the event.
+
+```
+final ORB orb = ORB.getInstance();
+    
+@Override
+public void onStart(String[] args){
+    orb.addEventListener(this);
+}
+
+@Override
+public void onStop() {
+    orb.removeEventListener(this);
+}
+
+@Subscribe
+public void onAnimationChanged(AnimationChanged e) {
+    final int anim = e.getActor().getAnimation();
+}
+```
+
+
+
