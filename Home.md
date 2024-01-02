@@ -6,7 +6,8 @@
 ### Discord
 *https://osrsbots.com/discord*
 
-<br/>
+\
+&nbsp;
 
 ## [FAQ](https://github.com/osrsbots-com/ORB/wiki/FAQ)
 Frequently asked questions
