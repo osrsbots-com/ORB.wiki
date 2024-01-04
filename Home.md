@@ -1,13 +1,4 @@
-# Welcome to the ORB Wiki!
-
-### Website
-*https://osrsbots.com/*
-
-### Discord
-*https://osrsbots.com/discord*
-
-\
-&nbsp;
+# Welcome to ORB's Wiki page!
 
 ## [FAQ](https://github.com/osrsbots-com/ORB/wiki/FAQ)
 Frequently asked questions
