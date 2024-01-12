@@ -29,5 +29,3 @@ https://www.proxifier.com/
 
 
 https://sandboxie-plus.com/
-
-**(**Note: *Sandboxie is a licensed application which requires reoccurring payment of either: $3/mo or $22/yr - not included in ORB membership!***)**
