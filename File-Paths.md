@@ -9,13 +9,11 @@ Data/Libs/Etc `C:\Users\USERNAME\AppData\Local\ORB`
 
 ### Linux
 
-Scripts/Logs `/Users/USERNAME/ORB/scripts`
-
-Data/Libs/Etc`/Users/USERNAME/Library/Application Support/ORB/`
+Scripts/Logs/Data/Libs/Etc `/home/USERNAME/ORB/`
 
 
 ### MacOS
 
-Scripts/Logs `/Users/USERNAME/ORB/scripts`
+Scripts/Logs `/Users/USERNAME/ORB/`
 
 Data/Libs/Etc `/Users/USERNAME/Library/Application Support/ORB/`
