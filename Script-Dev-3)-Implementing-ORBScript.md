@@ -26,7 +26,9 @@ TaskScript functions completely different and does not use the traditional loop(
 
 When started [TaskScript#setTasks()](https://orbclient.com/api/com/osrsbots/orb/scripts/framework/TaskScript.html#setTasks()) is called and the script can provide a list of [ScriptTask](https://orbclient.com/api/com/osrsbots/orb/scripts/framework/ScriptTask.html).
 
-ScriptTask are validated in the order they are provided, if ScriptTask#validate() returns true - 
+ScriptTask are validated in the order they are provided.
+
+If [ScriptTask#validate()](https://orbclient.com/api/com/osrsbots/orb/scripts/framework/ScriptTask.html#validate()) returns true the loop delay will be set by the `int` returned from [ScriptTask#execute()](https://orbclient.com/api/com/osrsbots/orb/scripts/framework/ScriptTask.html#execute()) this value follows the same rules as LoopingScript#loop(), positive for milliseconds and negative for game ticks. The delay will be at the end of processTasks() unless validated and [ScriptTask#isBlocking()](https://orbclient.com/api/com/osrsbots/orb/scripts/framework/ScriptTask.html#isBlocking()) is also true. If not blocking the delay will be set by the last ScriptTask which returns true on validate(). 
 
 
 **NOTE:** You can also use [ScriptUtil#setTasks()](https://orbclient.com/api/com/osrsbots/orb/api/util/ScriptUtil.html#setTasks(java.util.List)) at any time to change the tasks!
