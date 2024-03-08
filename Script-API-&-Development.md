@@ -31,7 +31,7 @@ https://www.jetbrains.com/idea/download
 ### File Structure
 Begin configuring your project by opening IntelliJ and selecting `File > New > Project`
 
-![New Project](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/1.png?raw=true)
+![New Project](https://github.com/osrsbots-com/ORB/blob/main/imgs/1.png?raw=true)
 
 
 Name your project and adjust the settings to match as shown
@@ -45,13 +45,13 @@ To begin we must create a [package](https://www.w3schools.com/java/java_packages
 
 Learn more about how to properly name a package [here](https://docs.oracle.com/javase/tutorial/java/package/namingpkgs.html)
 
-![Create Package](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/3.png?raw=true)
+![Create Package](https://github.com/osrsbots-com/ORB/blob/main/imgs/3.png?raw=true)
 
 Once the package is created you will need to create a main class, this is the start of our script, the main class is traditionally the name of script or application.
 
 Right click on the created package and reference the steps above `File > New > Java Class`
 
-![File Structure](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/4.png?raw=true)
+![File Structure](https://github.com/osrsbots-com/ORB/blob/main/imgs/4.png?raw=true)
 
 ### Import Library Jars
 
@@ -60,7 +60,7 @@ Nice! Your project file structure is ready to use, almost ready to start scripti
 To do this we need to open the project settings by selecting `File > Project Structure`
 Once the project settings are open select the **Libraries** tab.
 
-![Project Structure](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/5.png?raw=true)
+![Project Structure](https://github.com/osrsbots-com/ORB/blob/main/imgs/5.png?raw=true)
 
 Click the `+` button to add a new Java library, there are three jars we need to add to the project.
 
@@ -75,7 +75,7 @@ Combined, these provide access to the ORB and RuneLite API. They all work togeth
 
 [ORB JavaDocs](https://osrsbots-com.github.io/ORB/) | [RuneLite JavaDocs](https://static.runelite.net/api/runelite-api/net/runelite/api/package-summary.html)
 
-![Library Jars](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/7.png?raw=true)
+![Library Jars](https://github.com/osrsbots-com/ORB/blob/main/imgs/7.png?raw=true)
 
 ### Configure Artifact
 
@@ -83,17 +83,17 @@ Once the library jars are imported we need to setup the **Artifact**. This is th
 
 On the `Artifacts` tab click the `+` button and select `JAR > From modules with dependencies...`
 
-![Artifacts](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/8.png?raw=true)
+![Artifacts](https://github.com/osrsbots-com/ORB/blob/main/imgs/8.png?raw=true)
 
 In the next prompt leave the settings to the default, ensure they match the picture below, and press `OK`
 
-![New Artifact](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/9.png?raw=true)
+![New Artifact](https://github.com/osrsbots-com/ORB/blob/main/imgs/9.png?raw=true)
 
 Once the artifact is created you must select the imported jars from the `Output Layout` and press `-` to **Remove** them.
 
 Doing this ensures the library jars are not copied to the script's .jar file - which reduces file size, prevents duplicate imports, and prevents possible conflicts.
 
-![Output Layout](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/10.png?raw=true)
+![Output Layout](https://github.com/osrsbots-com/ORB/blob/main/imgs/10.png?raw=true)
 
 Press `OK` within the `Project Structure` to continue. The final step before writing code is to configure the `Rub/Debug Configurations`
 
@@ -101,16 +101,16 @@ Press `OK` within the `Project Structure` to continue. The final step before wri
 
 Near the top right, select `Current File > Edit Configurations...` 
 
-![Run Configurations](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/11.png?raw=true)
+![Run Configurations](https://github.com/osrsbots-com/ORB/blob/main/imgs/11.png?raw=true)
 
 Press the `+` button and select `Add New Configuration`
 
-![New Run Config](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/12.png?raw=true)
+![New Run Config](https://github.com/osrsbots-com/ORB/blob/main/imgs/12.png?raw=true)
 
 You may change the name to anything you'd like, here we use **Develop**.
 The main class should be `com.osrsbots.orb.exec.Develop` this is how we will run **development mode**, write scripts, and easily reload changes to test code. Once done press `OK` to add the run configuration - and it's time to start writing some code!
 
-![Create Run Configuration](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/13.png?raw=true)
+![Create Run Configuration](https://github.com/osrsbots-com/ORB/blob/main/imgs/13.png?raw=true)
 
 Now that the project is completely configured, we have setup;
 
@@ -125,18 +125,18 @@ Now that the project is completely configured, we have setup;
 ### Script Interface
 The first step is writing a Script is to implement the Script interface provided by `com.osrsbots.orb.scripts.Script`
 
-![Script Interface](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/14.png?raw=true)
+![Script Interface](https://github.com/osrsbots-com/ORB/blob/main/imgs/14.png?raw=true)
 
 The [Script](https://osrsbots-com.github.io/ORB/com/osrsbots/orb/scripts/Script.html) interface contains several methods to assist in script development, however, only one method `loop()` is **required**, you can access the [ScriptUtil](https://osrsbots-com.github.io/ORB/com/osrsbots/orb/api/util/ScriptUtil.html) class to adjust execution delay of **loop()**, with `setLoopDelay()`, and more! It is important that the main class is also annotated with the [ScriptMeta](https://osrsbots-com.github.io/ORB/com/osrsbots/orb/scripts/ScriptMeta.html) annotation, which provides ORB with information about your script - such as; author, name, and version.
 
-![Script Interface](https://github.com/osrsbots-com/ORB/blob/javadocs/imgs/15.png?raw=true)
+![Script Interface](https://github.com/osrsbots-com/ORB/blob/main/imgs/15.png?raw=true)
 
 ### Development, Run, and Reload Code
 
 When you are ready to run your code, press the green play button to initialize the Run/Debug Configuration we created previously. This will execute the ORB Launcher into development mode and load script to test.
 
-![Run Dev Mode](https://raw.githubusercontent.com/osrsbots-com/ORB/javadocs/imgs/16.png)
-![Dev Mode](https://raw.githubusercontent.com/osrsbots-com/ORB/javadocs/imgs/17.png)
+![Run Dev Mode](https://raw.githubusercontent.com/osrsbots-com/ORB/main/imgs/16.png)
+![Dev Mode](https://raw.githubusercontent.com/osrsbots-com/ORB/main/imgs/17.png)
 
 With the ORB Launcher open, and in `DEV MODE`, code in your script can be updated live without restarting the application by following two steps.
 
@@ -144,14 +144,14 @@ With the ORB Launcher open, and in `DEV MODE`, code in your script can be update
 * (Re)Build the project
 * Reload scripts
 
-![Reload Script](https://raw.githubusercontent.com/osrsbots-com/ORB/javadocs/imgs/19.png)
+![Reload Script](https://raw.githubusercontent.com/osrsbots-com/ORB/main/imgs/19.png)
 
 ### Compiling for Production
 
 When you are ready to distribute your script you can compile the source into a .jar file by selecting `Build > Build Artifacts...`
 and within the follow up prompt, select, `Artifact Name > Build`
 
-![Build Artifact](https://raw.githubusercontent.com/osrsbots-com/ORB/javadocs/imgs/20.png)
+![Build Artifact](https://raw.githubusercontent.com/osrsbots-com/ORB/main/imgs/20.png)
 
 This will produce your compiled source code into a jar file, to load the script outside of development place the compiled jar into the `scripts` folder located at `%UserProfile%/ORB/scripts` on Windows, `/home/user/ORB/scripts` on Linux, and `/Users/Username/ORB/scripts` on MacOS.
 
