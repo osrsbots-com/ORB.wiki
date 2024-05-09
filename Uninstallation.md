@@ -4,10 +4,9 @@
 ## Automatically
 Uninstalling can be as simple as a few clicks using the official (open-source) uninstaller
 
-![uninstaller](/imgs/uninstaller.png)
-
-**Download**
-
 https://github.com/osrsbots-com/Uninstaller/releases
+
+![uninstaller](https://github.com/osrsbots-com/ORB/blob/main/imgs/uninstaller.png)
+
 
 ## Manually 
