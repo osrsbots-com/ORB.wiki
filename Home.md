@@ -11,3 +11,6 @@ Data file paths; Windows, Linux, & MacOS
 
 ## [Script API & Development](https://github.com/osrsbots-com/ORB/wiki/Script-API-&-Development)
 Write Scripts using our intuitive API
+
+## [Uninstallation](https://github.com/osrsbots-com/ORB/wiki/Uninstallation)
+Remove all, or some, ORB related data
