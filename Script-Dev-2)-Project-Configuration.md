@@ -45,8 +45,23 @@ In order to compile our java files for ORB we will use Maven, we can create a pr
 The project will now compile with Maven, you should notice a new folder appear in your project's directory called `target`.
 Within this folder should be a sub-folder named `classes` with your compiled class files!
 
-In the top-right, configuration selector, a profile should have been created named `My-Project-name [compile]`
-
-You can select this profile and press the green `▶` button at any time to re-compile and update your class files.
+In the top-right, configuration selector, a profile should have been created named `My-Project-name [compile]`, located in the top-right,
+to the left of the green `▶` button. You can select this profile and press the `▶` button at any time to re-compile and update your class files.
 
 ### Run
+
+The final step is create a run profile which will open the ORB launcher in development mode and read our compiled class files.
+
+* Select the `Configuration Profile` drop-down box, which should contain your [compile] profile > Press `Edit Configurations`
+
+* Press the white `+` button, located in the top-left of the configurations panel > Select `Application`
+
+* Enter a name for the profile, such as **Run** or **Dev Mode**
+
+* In the `Main class` field enter **com.osrsbots.orb.Develop**
+
+* Press the blue `Okay` button, located at the bottom of the configurations panel
+
+Your newly created profile should be selected, if all was configured correctly, pressing the green `▶` button should open the ORB launcher with the text [DEV MODE] displayed above the ORB logo!
+
+
