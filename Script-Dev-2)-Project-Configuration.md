@@ -28,7 +28,9 @@
 
 ### Configure
 
-`Windows Only:` *Upon creation you may be prompted for **Windows Defender Configuration**. It is recommended to click **Automatically** which will allow IntelliJ to add an exception to Windows Defender, excluding scanning in our project's directory which can slow down compilation and other processes*
+*Upon creation you may be prompted for **Lombok requires enabled annotation processing**. This is used for logging and should be enabled by pressing **Enable annotation processing***
+
+`Windows Only:` *You may also be prompted for **Windows Defender Configuration**. It is recommended to click **Automatically** which will allow IntelliJ to add an exception to Windows Defender, excluding scanning in our project's directory which can slow down compilation and other processes*
 
 The final steps are to create configurations for **Compile** and **Run**
 
