@@ -9,7 +9,7 @@ Frequently asked questions
 ## [File Paths](https://github.com/osrsbots-com/ORB/wiki/File-Paths)
 Data file paths; Windows, Linux, & MacOS
 
-## [Script API & Development](https://github.com/osrsbots-com/ORB/wiki/Script-Dev-1)-Introduction)
+## [Script API & Development](https://github.com/osrsbots-com/ORB/wiki/Script-API-&-Development)
 Write Scripts using our intuitive API
 
 ## [Uninstallation](https://github.com/osrsbots-com/ORB/wiki/Uninstallation)
