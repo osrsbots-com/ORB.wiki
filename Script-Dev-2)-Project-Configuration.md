@@ -18,8 +18,15 @@
 
 * Open IntelliJ
 
-* File > New > Project from Version Control...
+* Top left `File` button > New > Project from Version Control...
 
+* Paste the HTTPS Clone URL into the `URL` field
 
+* Click `Clone` button > Wait...
 
-### 
+`Note:` *You may be prompted and required to login and authorize with Github*
+
+### Configure
+
+`Windows Only:` *Upon creation you may be prompted for **Windows Defender Configuration**. It is recommended to click **Automatically** which will allow IntelliJ to add an exception to Windows Defender, excluding scanning in our project's directory which can slow down compilation and other processes*
+
