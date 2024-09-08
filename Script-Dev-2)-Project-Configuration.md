@@ -51,6 +51,11 @@ In the top-right, a profile should have been created named `My-Project-name [com
 
 You can select this profile and press the `▶` button at any time to re-compile and update your class files.
 
+
+ 
+`Note:` *After creating changes in your project you should **clean** the project _before_ **compiling**. This can be done in one instance by using
+the command:* `mvn clean compile`
+
 ### Run
 
 The final step is create a run profile which will open the ORB launcher in development mode and read our compiled class files.
@@ -59,7 +64,7 @@ The final step is create a run profile which will open the ORB launcher in devel
 
 * Press the white `+` button, located in the top-left of the configurations panel > Select `Application`
 
-* Enter a name for the profile, such as **Run** or **Dev Mode**
+* Enter a name for the profile, such as **[run:dev]** or **Dev Mode**
 
 * In the `Main class` field enter **com.osrsbots.orb.Develop**
 
