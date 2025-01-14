@@ -1,5 +1,5 @@
 ### JavaDocs
-https://orbclient.com/api/
+https://docs.osrsbots.com/
 
 #### Ask questions in `#development` on our Discord server!
 https://osrsbots.com/discord
